@@ -1,0 +1,17 @@
+{
+  "name": "book-management-api",
+  "version": "1.0.0",
+  "description": "A beginner-friendly Express API for managing a community library's books.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.9.0"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "dev": "node --watch --env-file-if-exists=.env server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
+

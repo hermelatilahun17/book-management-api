@@ -1,0 +1,21 @@
+[
+  {
+    "id": 1,
+    "title": "Things Fall Apart",
+    "author": "Chinua Achebe",
+    "genre": "Fiction"
+  },
+  {
+    "id": 2,
+    "title": "Verity",
+    "author": "collen hover",
+    "genre": "romance"
+  },
+  {
+    "id": 3,
+    "title": "Rich Dad Poor Dad",
+    "author": "robert kioskie",
+    "genre": "self help"
+  }
+]
+
